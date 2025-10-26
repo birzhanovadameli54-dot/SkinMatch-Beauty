@@ -1,0 +1,26 @@
+.header{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #86B1CC;
+    padding: 30px;
+}
+body{
+    background-color: #F6FCFF;
+}
+.feature{
+    margin: 20px;
+    padding: 20px;
+    background-color: #C5DFEF;
+    border-radius: 0px 30px;
+}
+.zagolovok{
+    text-decoration: none;
+    color:#0d1c25;
+    font-size: 30px;
+}
+.menu>a{
+ text-decoration: none;
+    color:#0d1c25;   
+}
